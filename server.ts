@@ -67,7 +67,7 @@ function optionalAuth(req: AuthRequest, res: Response, next: NextFunction) {
 
 async function startServer() {
   const app = express();
-  const PORT = 3000;
+  const PORT = Number(process.env.PORT) || 3000;
 
   app.use(cookieParser());
   app.use(express.json({ limit: "5mb" }));
