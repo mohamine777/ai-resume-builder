@@ -1,8 +1,25 @@
 {
-  "name": "react-example",
+  "name": "ai-resume-builder",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
+  "description": "Full-stack AI Resume Builder with Gemini-powered ATS optimization, real-time scoring, and selectable-text PDF export.",
   "type": "module",
+  "author": "mohamine777",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mohamine777/ai-resume-builder.git"
+  },
+  "keywords": [
+    "resume-builder",
+    "ai",
+    "gemini-api",
+    "ats-optimization",
+    "react",
+    "typescript",
+    "postgresql",
+    "pdf-export"
+  ],
   "scripts": {
     "dev": "tsx server.ts",
     "build": "vite build && esbuild server.ts --bundle --platform=node --format=cjs --packages=external --sourcemap --outfile=dist/server.cjs",

@@ -16,14 +16,12 @@ import {
   Star, 
   ChevronDown, 
   Award,
-  Layers,
-  Search,
-  PenTool
+  Layers
 } from 'lucide-react';
 import { useState } from 'react';
 import { useUIStore } from '../../store/useUIStore';
 import { useAuth } from '../../hooks/useAuth';
-import { toast } from 'sonner';
+
 
 export default function Landing() {
   const { setActiveView } = useUIStore();
@@ -45,11 +43,11 @@ export default function Landing() {
     },
     {
       q: 'How does the Gemini AI integration assist me?',
-      a: 'The builder runs Gemini 1.5 Flash to automatically rewrite dense summaries, suggest robust STAR experience bullet accomplishments (Situation, Task, Action, Result), recommend missing keywords, and assign real-time score indicators to help pass filters.'
+      a: 'The builder runs Gemini AI to automatically rewrite dense summaries, suggest robust STAR experience bullet accomplishments (Situation, Task, Action, Result), recommend missing keywords, and assign real-time score indicators to help pass filters.'
     },
     {
       q: 'Is there a limit to how many resumes I can build?',
-      a: 'ResuCraft supports unlimited local iterations. Registered accounts can sync multiple active variations on our secure Supabase database to target different industry branches.'
+      a: 'ResuCraft supports unlimited local iterations. Registered accounts can sync multiple active variations on our secure PostgreSQL database to target different industry branches.'
     },
     {
       q: 'Can I change templates on the fly?',
@@ -84,7 +82,7 @@ export default function Landing() {
     {
       icon: <ShieldCheck className="w-5 h-5 text-indigo-500" />,
       title: 'Durable Syncing',
-      desc: 'Built on persistent Supabase database security rules, preserving history against cookie clearing or session drops.'
+      desc: 'Built on persistent PostgreSQL database with JWT authentication, preserving history against cookie clearing or session drops.'
     },
     {
       icon: <FileText className="w-5 h-5 text-indigo-500" />,

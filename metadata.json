@@ -1,6 +1,0 @@
-{
-  "name": "AI Resume Builder",
-  "description": "A full-stack, production-grade AI Resume Builder featuring ATS optimization, dynamic templates, inline scoring, and real selectable text PDF downloads.",
-  "requestFramePermissions": ["camera"],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}

@@ -27,7 +27,6 @@ import {
   Undo2,
   Cpu,
   RefreshCw,
-  FolderOpen,
   Download,
   Upload,
   Cloud,

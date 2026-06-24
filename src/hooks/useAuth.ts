@@ -29,10 +29,6 @@ export const useAuthStore = create<AuthStoreState>((set, get) => {
       if (get().hasChecked) return;
       set({ hasChecked: true });
 
-      // Clear residual localStorage tokens from previous implementation
-      localStorage.removeItem('resucraft_token');
-      localStorage.removeItem('resucraft_user');
-
       try {
         const res = await fetch('/api/auth/me', {
           credentials: 'include',

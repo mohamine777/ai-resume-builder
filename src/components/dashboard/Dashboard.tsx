@@ -15,17 +15,13 @@ import {
   FileCheck2, 
   Database, 
   Activity, 
-  Sparkles,
-  ArrowRight,
   User,
-  ExternalLink,
-  ChevronRight,
   TrendingUp
 } from 'lucide-react';
 import { useResumeStore } from '../../store/useResumeStore';
 import { useUIStore } from '../../store/useUIStore';
 import { useAuth } from '../../hooks/useAuth';
-import { Resume, TemplateType, LanguageProficiency } from '../../types';
+import { Resume } from '../../types';
 import { toast } from 'sonner';
 
 export default function Dashboard() {
