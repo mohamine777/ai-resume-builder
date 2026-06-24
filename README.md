@@ -1,2 +1,20 @@
-# ai-resume-builder
-AI Resume Builder is a web application for creating and managing professional resumes with AI assistance. Built with React, Vite, Express, TypeScript, and PostgreSQL, it features secure JWT authentication, ATS scoring, multiple templates, and AI-powered content generation. 🚀 
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+</div>
+
+# Run and deploy your AI Studio app
+
+This contains everything you need to run your app locally.
+
+View your app in AI Studio: https://ai.studio/apps/2c3432c7-f5bc-42e4-9469-a54d5938d1ae
+
+## Run Locally
+
+**Prerequisites:**  Node.js
+
+
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`
