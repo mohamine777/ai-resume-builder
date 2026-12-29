@@ -2,13 +2,12 @@
 
 # ✨ ResuCraft — AI Resume Builder
 
-**Build ATS-optimized resumes with Gemini AI, real-time scoring, and professional templates.**
+**Build resume drafts tailored to target roles with Gemini AI, real-time scoring, and professional templates.**
 
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)](https://react.dev/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17-4169E1?logo=postgresql&logoColor=white)](https://www.postgresql.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-22c55e.svg)](./LICENSE)
-[![Build](https://img.shields.io/badge/Build-Passing-22c55e?logo=vite&logoColor=white)]()
 
 </div>
 
@@ -16,7 +15,7 @@
 
 ## 📋 Overview
 
-ResuCraft is a **full-stack AI-powered resume builder** that helps job seekers create professional, ATS-compliant resumes. It combines a beautiful React frontend with a Node.js/Express backend, PostgreSQL database, and Google's Gemini AI to deliver real-time resume optimization and scoring.
+ResuCraft is a **full-stack AI-powered resume builder** that helps job seekers create professional, resumes informed by ATS-style checks. It combines a beautiful React frontend with a Node.js/Express backend, PostgreSQL database, and Google's Gemini AI to deliver real-time resume optimization and scoring.
 
 Built for developers, designers, and professionals who want to stand out — not just pass the filter.
 
@@ -41,14 +40,14 @@ Built for developers, designers, and professionals who want to stand out — not
 
 ---
 
-## 📸 Screenshots
+## Engineering highlights
 
-<!-- Add your screenshots here -->
-<!-- ![Dashboard](./screenshots/dashboard.png) -->
-<!-- ![Editor](./screenshots/editor.png) -->
-<!-- ![Landing](./screenshots/landing.png) -->
+- Server-side AI requests and a structured resume editing workflow.
+- PostgreSQL-backed user data and resume CRUD, with a JSONB resume model.
+- Authentication using signed JWTs in HTTP-only cookies and bcrypt password hashing.
+- PDF export, template rendering, drag-and-drop reordering and client-side state management.
 
-> 💡 **Tip:** Run the app locally and take screenshots of the Landing, Dashboard, and Editor views to add here.
+See the [React source](src/), [API implementation](server.ts), and [database setup](db.ts).
 
 ---
 
@@ -105,7 +104,7 @@ Built for developers, designers, and professionals who want to stand out — not
 │        │             │                   │              │
 │  ┌─────┴─────────────┴───┐  ┌────────────┴───────────┐ │
 │  │     PostgreSQL (pg)   │  │   Google Gemini API    │  │
-│  │  users • resumes      │  │   gemini-3.5-flash     │  │
+│  │  users • resumes      │  │   Gemini API           │  │
 │  └───────────────────────┘  └────────────────────────┘  │
 └─────────────────────────────────────────────────────────┘
 ```
@@ -212,7 +211,7 @@ CREATE TABLE IF NOT EXISTS resumes (
 
 ## 🔐 Authentication Flow
 
-ResuCraft uses **JWT tokens stored in HTTP-only cookies** — a secure, industry-standard approach:
+ResuCraft uses **JWT tokens stored in HTTP-only cookies** — an approach that reduces direct JavaScript access to tokens:
 
 ```
 ┌──────────┐                    ┌──────────────┐                ┌────────────┐
@@ -244,7 +243,7 @@ ResuCraft uses **JWT tokens stored in HTTP-only cookies** — a secure, industry
 **Security highlights:**
 - Passwords hashed with bcrypt (12 salt rounds)
 - JWT stored in HTTP-only cookies (inaccessible to JavaScript)
-- `sameSite: "lax"` prevents CSRF attacks
+- `sameSite: "lax"` helps reduce cross-site request risks; review CSRF protection before deployment
 - Token expiry: 7 days
 - No localStorage authentication
 
@@ -373,8 +372,12 @@ This project is licensed under the **MIT License** — see the [LICENSE](./LICEN
 
 <div align="center">
 
-**Built with ❤️ and AI**
+**Portfolio project · Full-stack web development**
 
 [⬆ Back to Top](#-resucraft--ai-resume-builder)
 
 </div>
+
+---
+
+Explore more projects on [@mohamine777](https://github.com/mohamine777).
